@@ -1,0 +1,15 @@
+services:
+  grafana:
+    image: grafana/grafana:12.3.1
+    container_name: zakia-grafana
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS=zakia-zakiamohamud-panel
+      - GF_PLUGINS_ENABLE_ANGULAR=true
+      - GF_SECURITY_ALLOW_EMBEDDING=true
+      - GF_SECURITY_ADMIN_USER=zakia
+      - GF_SECURITY_ADMIN_PASSWORD=zakia
+    volumes:
+      - ./dist:/var/lib/grafana/plugins/zakia-zakiamohamud-panel/dist:ro
+      - ./plugin.json:/var/lib/grafana/plugins/zakia-zakiamohamud-panel/plugin.json:ro

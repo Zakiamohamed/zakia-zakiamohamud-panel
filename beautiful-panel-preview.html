@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zakiamohamud Dashboard Panel - Preview</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0f0f23;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 40px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 30px;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+        .header h1 {
+            font-size: 42px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 20px;
+            opacity: 0.8;
+        }
+        .panel-preview {
+            background: #1e1e1e;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            border: 1px solid #333;
+        }
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #667eea;
+        }
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+        .metric-card {
+            background: linear-gradient(135deg, #2a5298, #1e3c72);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .metric-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+        .metric-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+        .metric-value {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .metric-label {
+            font-size: 16px;
+            opacity: 0.9;
+            margin-bottom: 12px;
+        }
+        .metric-change {
+            background: rgba(76, 175, 80, 0.2);
+            color: #4CAF50;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            display: inline-block;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+        .info-card {
+            padding: 30px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .info-card:hover {
+            transform: scale(1.05);
+        }
+        .card-icon {
+            font-size: 48px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .card-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .card-value {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .card-desc {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .features {
+            background: #2d2d2d;
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 40px;
+        }
+        .features h3 {
+            color: #764ba2;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .feature-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .feature-item::before {
+            content: "✅";
+            font-size: 20px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #333;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Zakiamohamud Dashboard Panel</h1>
+            <p>Advanced Web Programming Project - Grafana Custom Panel</p>
+        </div>
+        
+        <div class="panel-preview">
+            <!-- Metrics Section -->
+            <div class="section-title">📊 Key Metrics</div>
+            <div class="metrics-grid">
+                <div class="metric-card" style="background: linear-gradient(135deg, #4CAF50, #2E7D32);">
+                    <div class="metric-icon">👤</div>
+                    <div class="metric-value">1,234</div>
+                    <div class="metric-label">Active Users</div>
+                    <div class="metric-change">+12%</div>
+                </div>
+                <div class="metric-card" style="background: linear-gradient(135deg, #2196F3, #0D47A1);">
+                    <div class="metric-icon">💰</div>
+                    <div class="metric-value">$45,678</div>
+                    <div class="metric-label">Revenue</div>
+                    <div class="metric-change">+8%</div>
+                </div>
+                <div class="metric-card" style="background: linear-gradient(135deg, #FF9800, #EF6C00);">
+                    <div class="metric-icon">📱</div>
+                    <div class="metric-value">8,901</div>
+                    <div class="metric-label">Sessions</div>
+                    <div class="metric-change">+15%</div>
+                </div>
+                <div class="metric-card" style="background: linear-gradient(135deg, #9C27B0, #6A1B9A);">
+                    <div class="metric-icon">📈</div>
+                    <div class="metric-value">4.5%</div>
+                    <div class="metric-label">Conversion</div>
+                    <div class="metric-change">+2%</div>
+                </div>
+            </div>
+            
+            <!-- Info Cards Section -->
+            <div class="section-title">🧾 Info Cards</div>
+            <div class="cards-grid">
+                <div class="info-card" style="background: linear-gradient(135deg, #4CAF50, #2E7D32);">
+                    <div class="card-icon">⭐</div>
+                    <div class="card-title">Performance</div>
+                    <div class="card-value">Excellent</div>
+                    <div class="card-desc">System performance is optimal</div>
+                </div>
+                <div class="info-card" style="background: linear-gradient(135deg, #2196F3, #0D47A1);">
+                    <div class="card-icon">🔄</div>
+                    <div class="card-title">Uptime</div>
+                    <div class="card-value">99.9%</div>
+                    <div class="card-desc">Last 30 days uptime</div>
+                </div>
+                <div class="info-card" style="background: linear-gradient(135deg, #FF9800, #EF6C00);">
+                    <div class="card-icon">⚠️</div>
+                    <div class="card-title">Alerts</div>
+                    <div class="card-value">3</div>
+                    <div class="card-desc">Active alerts</div>
+                </div>
+                <div class="info-card" style="background: linear-gradient(135deg, #9C27B0, #6A1B9A);">
+                    <div class="card-icon">😊</div>
+                    <div class="card-title">Satisfaction</div>
+                    <div class="card-value">94%</div>
+                    <div class="card-desc">User satisfaction score</div>
+                </div>
+            </div>
+            
+            <!-- Footer -->
+            <div style="margin-top: 50px; padding-top: 25px; border-top: 2px solid rgba(255,255,255,0.1); text-align: center;">
+                <div style="display: flex; justify-content: center; gap: 15px; margin-bottom: 15px; flex-wrap: wrap;">
+                    <span style="background: #667eea; padding: 8px 16px; border-radius: 20px;">Grafana Panel</span>
+                    <span style="background: #764ba2; padding: 8px 16px; border-radius: 20px;">Custom Dashboard</span>
+                    <span style="background: #4CAF50; padding: 8px 16px; border-radius: 20px;">Advanced Web Programming</span>
+                </div>
+                <div style="font-size: 16px; opacity: 0.8;">
+                    Created with ❤️ by <strong style="color: #667eea;">zakiamohamud</strong>
+                </div>
+            </div>
+        </div>
+        
+        <div class="features">
+            <h3>✨ Panel Features</h3>
+            <div class="feature-list">
+                <div class="feature-item">Info cards with icons and colors</div>
+                <div class="feature-item">Metric tiles with percentage changes</div>
+                <div class="feature-item">Styled layout with CSS Grid</div>
+                <div class="feature-item">Editable options (title, colors, sections)</div>
+                <div class="feature-item">Interactive hover animations</div>
+                <div class="feature-item">Responsive design for all screens</div>
+                <div class="feature-item">Professional gradient backgrounds</div>
+                <div class="feature-item">Box shadows and smooth transitions</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Custom Grafana Panel Plugin for Advanced Web Programming Course</p>
+            <p style="margin-top: 10px; font-size: 14px;">Includes: module.js, plugin.json, configuration files, and installation scripts</p>
+        </div>
+    </div>
+</body>
+</html>

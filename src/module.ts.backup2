@@ -1,0 +1,29 @@
+import React from 'react';
+import { PanelProps } from '@grafana/data';
+import { SimpleOptions } from './types';
+
+interface Props extends PanelProps<SimpleOptions> {}
+
+export const SimplePanel: React.FC<Props> = ({ options, width, height }) => {
+  return (
+    <div
+      style={{
+        width: width + 'px',
+        height: height + 'px',
+        backgroundColor: options.bgColor ?? '#1f60c4',
+        color: 'white',
+        padding: '20px',
+        borderRadius: '12px',
+        boxSizing: 'border-box',
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'center',
+        fontFamily: 'Arial, sans-serif',
+      }}
+    >
+      <h2>{options.title || 'Zakia Mohamud Panel'}</h2>
+      <p><strong>User:</strong> zakiamohamud</p>
+      <p>{options.description || 'Advanced Web Programming Final Project'}</p>
+    </div>
+  );
+};

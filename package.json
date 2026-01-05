@@ -1,0 +1,36 @@
+{
+  "name": "zakia-panel",
+  "version": "1.0.0",
+  "description": "Grafana Panel for Advanced Web Programming",
+  "author": "Zakia Mohamud",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node node_modules/@grafana/toolkit/bin/grafana-toolkit.js plugin:build",
+    "dev": "node node_modules/@grafana/toolkit/bin/grafana-toolkit.js plugin:dev",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@grafana/data": "^10.2.0",
+    "@grafana/runtime": "^10.2.0",
+    "@grafana/ui": "^10.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@grafana/toolkit": "^9.5.3",
+    "@swc/core": "^1.15.8",
+    "@swc/jest": "^0.2.39",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "css-loader": "^6.8.1",
+    "style-loader": "^3.3.3",
+    "ts-loader": "^9.5.0",
+    "typescript": "^4.9.5",
+    "webpack": "^5.89.0",
+    "webpack-cli": "^5.1.4"
+  }
+}

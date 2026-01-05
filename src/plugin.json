@@ -1,0 +1,17 @@
+{
+  "id": "zakia-zakiamohamud-panel",
+  "type": "panel",
+  "name": "Zakia Mohamud Panel",
+  "description": "Custom Grafana panel plugin",
+  "info": {
+    "author": {
+      "name": "Zakia"
+    },
+    "version": "1.0.0",
+    "updated": "2026-01-03"
+  },
+  "dependencies": {
+    "grafanaVersion": ">=9.0.0",
+    "plugins": []
+  }
+}
